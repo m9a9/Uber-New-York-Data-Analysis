@@ -75,18 +75,22 @@ Cross-tabulated month × weekday and visualized with grouped bar charts (Plotly)
 - June recorded the highest monthly volume in the sample; January the lowest.
 - Saturday and Friday lead on weekdays; Monday is consistently the lowest.
  
-<<<<<<< HEAD
-![Monthly Trends](Uber-New-York-Data-Analysis\charts\monthly_pickup.png)
-=======
-![Monthly Trends](charts\Monthly_picksup.png)
->>>>>>> 7b767f1ea754a63e417f0ce100516e0e30af0da4
+![Monthly Trends](charts\monthly_pickup.png)
 <!-- [Insert Chart] Replace with a screenshot of the "Uber Picks up by Month & Weekday" chart -->
  
 #### 2️⃣ Hourly Rush Analysis
 Aggregated pickups by weekday and hour and plotted one line per weekday.
 - Weekday evenings form the main peak; Monday also shows a morning commute bump.
 - Weekend nights stay busy late into the evening.
-- **[Insert Finding]** the exact peak hour you want to highlight for each weekday.
+**Key Insights**
+
+- 🌅 **Weekday morning commute:** Mon-Fri pickups rise sharply at **08:00-09:00** (about 650-735 per hour). Weekends show no morning peak, which points to commuter-driven demand.
+- 🌆 **Evening is the main rush:** weekday demand peaks at **18:00-19:00**, with **Thursday and Friday the strongest** (about 1,170-1,200 pickups at the peak) and **Monday the weakest** (about 835).
+- 🌙 **Weekend nightlife effect:** **Saturday at 23:00 is the highest point of the week (about 1,290 pickups)**, and Friday follows at about 1,210. The late-night demand carries into early Sunday, with about 1,115 pickups at midnight.
+- 😴 **Overnight low:** demand bottoms out at **02:00-04:00** on weekdays (about 60-140 pickups per hour).
+- 📊 **Three demand profiles:** Mon-Wed share a similar curve, Thu-Fri have the strongest weekday evenings, and Sat-Sun are driven by late-night activity.
+
+**Business impact:** prioritize driver supply for weekday mornings, Thursday/Friday evenings, and Friday/Saturday nights, and use incentives or promotions to lift weak periods like Monday evenings.
  
 ![Hourly Rush](charts/Hourly_rush.png)
 <!-- [Insert Chart] "Hourly Rush by Weekday" line chart -->
