@@ -3,10 +3,10 @@
 > **Where, when, and through whom does New York City ride-hailing demand concentrate?**
 > An end-to-end Python analysis of Uber pickup data that turns raw trip records into demand patterns, rush-hour profiles, dispatch-base concentration, and airport demand insights.
  
-![Python](D:\Mahmoud\ANALYSIS PROJECT\Python Projects\Uber-New-York-Data-Analysis\charts\Monthly_picksup.png)
-![Pandas](D:\Mahmoud\ANALYSIS PROJECT\Python Projects\Uber-New-York-Data-Analysis\charts\Hourly_rush.png)
-![Plotly](D:\Mahmoud\ANALYSIS PROJECT\Python Projects\Uber-New-York-Data-Analysis\charts\pareto_bases.png)
-![Matplotlib](D:\Mahmoud\ANALYSIS PROJECT\Python Projects\Uber-New-York-Data-Analysis\charts\airport_demand.png)
+![Python](charts/Monthly_pickups.png)
+![Pandas](charts/Hourly_rush.png)
+![Plotly](charts/pareto_bases.png)
+![Matplotlib](charts/airport_demand.png)
 
  
 ---
