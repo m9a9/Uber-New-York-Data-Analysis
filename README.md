@@ -75,7 +75,7 @@ Cross-tabulated month × weekday and visualized with grouped bar charts (Plotly)
 - June recorded the highest monthly volume in the sample; January the lowest.
 - Saturday and Friday lead on weekdays; Monday is consistently the lowest.
  
-![Monthly Trends](charts\monthly_pickup.png)
+![Monthly Trends](charts/monthly_pickup.png)
 <!-- [Insert Chart] Replace with a screenshot of the "Uber Picks up by Month & Weekday" chart -->
  
 #### 2️⃣ Hourly Rush Analysis
