@@ -207,8 +207,7 @@ uber-new-york-analysis/
  
 ## 👤 Author
  
-**[Mahmoud Abdelsalam]**
+**Mahmoud Abdelsalam**
 Data Analyst | Python · SQL · Excel · Power BI
-🔗 [LinkedIn](www.linkedin.com/in/mahmoud-ahmed09
+🔗 [LinkedIn](www.linkedin.com/in/mahmoud-ahmed09)
 
-) · 
