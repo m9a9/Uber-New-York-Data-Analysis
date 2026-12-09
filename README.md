@@ -2,11 +2,6 @@
  
 > **Where, when, and through whom does New York City ride-hailing demand concentrate?**
 > An end-to-end Python analysis of Uber pickup data that turns raw trip records into demand patterns, rush-hour profiles, dispatch-base concentration, and airport demand insights.
- 
-![Monthly_Pickup](charts/Monthly_pickups.png)
-![Hourly Rush](charts/Hourly_rush.png)
-![Pareto Analysis](charts/pareto_bases.png)
-![Airport pressure](charts/airport_demand.png)
 
 ---
  
@@ -80,7 +75,7 @@ Cross-tabulated month × weekday and visualized with grouped bar charts (Plotly)
 - June recorded the highest monthly volume in the sample; January the lowest.
 - Saturday and Friday lead on weekdays; Monday is consistently the lowest.
  
-![Monthly Trends](charts/Monthly_pickups.png)
+![Monthly Trends](charts\Monthly_picksup.png)
 <!-- [Insert Chart] Replace with a screenshot of the "Uber Picks up by Month & Weekday" chart -->
  
 #### 2️⃣ Hourly Rush Analysis
